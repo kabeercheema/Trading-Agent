@@ -1,0 +1,12 @@
+{
+  "name": "Northstar TSX Advisor",
+  "short_name": "Northstar",
+  "description": "Local-first, explainable TSX day-trading research signals.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d12",
+  "theme_color": "#090d12",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

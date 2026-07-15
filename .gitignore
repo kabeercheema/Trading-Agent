@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+backend/venv/
+frontend/node_modules/
+frontend/dist/
+.env
+*.log
+questrade-vault.json
+data/
